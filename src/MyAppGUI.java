@@ -1,7 +1,7 @@
 import javax.swing.*;
 import java.awt.*;
 import java.awt.event.*;
-
+//CREANDO MI APLICACION CON INTERFAZ
 public class MyAppGUI extends JFrame {
     private String nombre = "Mario";
     private String tipoDeCuenta = "Ahorros";
